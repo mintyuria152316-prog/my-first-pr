@@ -1,12 +1,12 @@
-﻿# my-first-pr
+# my-first-pr
 
-A practise repository for learing how to use Git and Github.
+A practice repository for learning how to use Git and GitHub.
 
-## Instalation
+## Installation
 
-1. Clone the repositry
+1. Clone the repository
 2. Run the project
 
-## Useage
+## Usage
 
 This is a sample project.
